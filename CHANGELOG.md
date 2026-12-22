@@ -1,6 +1,6 @@
 # Changelog
 
-## v1.1.1 — 2026-12-22
+## v1.1.1 — 2026-12-22 (Windows and macOS)
 
 - **Fix**: the Folder path and Move Duplicates destination fields now accept typed and pasted paths (local, mapped-drive, or UNC) — previously Browse… was the only way to fill them. Invalid input (e.g. a pasted link) is now rejected immediately with a message instead of failing later at scan/move time.
 
