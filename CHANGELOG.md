@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.1.1 — 2026-12-22
+
+- **Fix**: the Folder path and Move Duplicates destination fields now accept typed and pasted paths (local, mapped-drive, or UNC) — previously Browse… was the only way to fill them. Invalid input (e.g. a pasted link) is now rejected immediately with a message instead of failing later at scan/move time.
+
 ## v1.1.0 — 2026-12-22
 
 - **Move Duplicates**: safely relocate redundant exact-duplicate copies to a folder you choose — all at once, as a hand-picked batch, or one photo at a time. Automatic or manual keeper selection, a choice of destination organisation (single folder or preserving the original folder structure, remembered for next time), collision-safe naming, a pre-flight integrity check, progress reporting, and full Undo. Every move is copy → re-verify → remove-original-only-on-match. Never permanent deletion.

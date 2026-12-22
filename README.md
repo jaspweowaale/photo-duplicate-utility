@@ -17,6 +17,16 @@ A free desktop application for Windows and macOS that finds duplicate photos on 
 
 **Never permanent deletion.** At most, a redundant copy is relocated to a folder you chose — and that move can always be undone. There is no AI, no cloud upload, and no telemetry. All scanning, comparison, and moving happens entirely on your computer.
 
+## Screenshots
+
+![Side-by-side comparison of two duplicate photos](screenshots/screenshot-1-compare.png)
+![Duplicates list, with a Keeper badge and per-file move controls](screenshots/screenshot-2-duplicates-list.png)
+![Move Duplicates dialog, showing destination, layout choice, and a live preview](screenshots/screenshot-3-move-duplicates.png)
+![Move complete summary, with Open Destination Folder and Undo](screenshots/screenshot-4-move-complete.png)
+
+All screenshots use synthetic demo photos — no real personal data.
+More at [holisticdata.com/photo-duplicate-utility](https://holisticdata.com/photo-duplicate-utility/).
+
 ## Installing
 
 ### Windows
