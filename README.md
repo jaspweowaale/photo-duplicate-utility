@@ -1,28 +1,39 @@
 # Photo Duplicate Utility
 
-A free Windows desktop application that finds duplicate photos on your computer, external drives, and network shares — and lets you review them side by side. Part of the **Frog Utilities** family from Holistic Data: local-first, private, no subscription, no account.
+A free desktop application for Windows and macOS that finds duplicate photos on your computer, external drives, and network shares — lets you review them side by side, and can safely move redundant copies out of the way. Part of the **Frog Utilities** family from Holistic Data: local-first, private, no subscription, no account.
 
 ## What it does
 
-- Scans the folders you choose (recursively, with a per-folder option to turn that off), including local drives, external/USB drives, and network shares (UNC paths and mapped drives).
+- Scans the folders you choose (recursively, with a per-folder option to turn that off), including local drives, external/USB drives, and network shares (UNC paths and mapped drives, on Windows and macOS alike).
 - Finds **exact** duplicates using content hashing (SHA-256) — never just filename or size guessing.
 - Reads embedded photo metadata where present: dimensions, capture date, camera, exposure, GPS.
 - Lets you compare duplicate photos side by side, with zoom and full metadata.
-- Exports your photo inventory or duplicate list to a CSV file.
+- **Move Duplicates**: safely relocates redundant exact-duplicate copies to a folder you choose — all at once, as a hand-picked batch, or one photo at a time. One verified copy is always kept per group. Every file is copied, re-verified byte-for-byte, and only then removed from its original location. **Undo** restores everything, any time.
+- **Suggested Photo Locations**: finds likely photo folders on your computer automatically (Pictures, cloud-sync folders, memory cards, external drives, and more). Nothing is scanned until you say so.
+- A cloud-sync safety warning before moving files into or out of a folder synced by OneDrive, Google Drive, Dropbox, or iCloud.
+- Exports your photo inventory, duplicate list, or a per-folder summary to a CSV file.
 
 ## What it does not do
 
-**This version is read-only.** It never deletes, moves, renames, or otherwise modifies your photos. It only scans, compares, and reports — it is a duplicate *finder*, not an automatic cleanup tool. Safe duplicate management (reviewing and moving redundant copies, with safeguards) is planned for a future release.
-
-There is no AI, no cloud upload, and no telemetry. All scanning and comparison happens entirely on your computer.
+**Never permanent deletion.** At most, a redundant copy is relocated to a folder you chose — and that move can always be undone. There is no AI, no cloud upload, and no telemetry. All scanning, comparison, and moving happens entirely on your computer.
 
 ## Installing
+
+### Windows
 
 1. Download the latest `PhotoDuplicateUtility-vX.Y.Z-win64.zip` from the [Releases](../../releases) page.
 2. Extract it anywhere.
 3. Run `photoduplicateutility.exe`. (Windows may show a SmartScreen warning because this build isn't code-signed — click "More info" → "Run anyway" if you trust the source.)
 
 Requires Windows 10/11 and the Microsoft Edge WebView2 Runtime, which is already installed on most current Windows systems.
+
+### macOS (Public Preview — Apple Silicon and Intel)
+
+1. Download the Apple Silicon or Intel `.zip` from the [Releases](../../releases) page (check your Mac's chip under **About This Mac**).
+2. Unzip it and drag **Photo Duplicate Utility.app** into your **Applications** folder.
+3. The first time you open it, macOS will say it "cannot be opened because it is from an unidentified developer." This is expected — this build is **ad-hoc signed, not notarized** (no paid Apple Developer account). Right-click (or Control-click) the app, choose **Open**, then confirm **Open**. You only need to do this once.
+
+Requires macOS 11+. The Apple Silicon build is tested on real hardware. The Intel build is compiled and signed the same way but has not been runtime-verified on actual Intel Mac hardware — both are offered as a **Public Preview**; please report any issues.
 
 ## Privacy
 
